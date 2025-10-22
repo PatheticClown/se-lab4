@@ -1,4 +1,3 @@
 SUCCESS # created ship
 SUCCESS # fired primary
-SUCCESS # fired secodnary
-SUCCESS # fired secodnary 
+SUCCESS # fired primary again

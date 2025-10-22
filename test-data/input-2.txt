@@ -1,0 +1,3 @@
+#Create ship with only secondary ammo
+gt4500,0,0,10,0 
+torpedo,single # should give success

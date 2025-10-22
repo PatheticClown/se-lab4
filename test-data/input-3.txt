@@ -1,0 +1,5 @@
+#Create torpedo that will always fail if secondary tries to fire first, also looks for alternating to work. (1.-2.)
+gt4500,10,0,10,1
+torpedo,single # should only fail if secondary tries to fire first
+torpedo,single # should fail, since we are alternating
+torpedo,single # should be success

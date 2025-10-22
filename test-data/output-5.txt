@@ -1,0 +1,4 @@
+SUCCESS # create ship
+FAIL # first fails
+SUCCESS # secodnary success
+FAIL # first fails again

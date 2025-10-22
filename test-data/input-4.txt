@@ -1,0 +1,3 @@
+#test detecting if next in line is empty
+gt4500,0,0,1,0
+torpedo,single

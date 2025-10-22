@@ -1,0 +1,2 @@
+SUCCESS # <- created ship
+SUCCESS # <- fired from secodnary

@@ -1,0 +1,5 @@
+#Expecting to fail after firing all torpedos in store
+gt4500,1,0,1,0
+torpedo,all
+torpedo,single
+torpedo,all

@@ -1,0 +1,4 @@
+#Create ship that tries to fire the secondary if the first is empty (3.)
+gt4500,0,0,10,0
+torpedo,single # should give success
+torpedo,single # should also give success

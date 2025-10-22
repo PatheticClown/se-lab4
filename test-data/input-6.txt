@@ -1,0 +1,4 @@
+#created ship that tests for primary emptiness detection
+gt4500,2,0,0,0
+torpedo,single # fire primary
+torpedo,single # fire primary again

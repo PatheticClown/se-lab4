@@ -1,3 +1,4 @@
 SUCCESS # created ship
 SUCCESS # fired all torpedos in store
 FAIL # fails to fire, since its supposed to be empty
+FAIL # should not be able to fire all again
